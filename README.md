@@ -10,8 +10,7 @@
 
 ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
 
-
-  ![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d)
+꒰ྀི⏔⏔⏔ ꒰ ᧔ ![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d) ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=Lead+me+on+I+wont+ignore+it+.+I'll+go;.;I+think+I'm+a+little+bit+obsessed+.;Cuz+everytime+you+call+%2C+%E2%94%80%E2%94%80%E2%94%80%E2%94%80;And+i+get+just+a+little+bit+%E2%94%80%E2%94%80;.;And+I+like+it+.;." alt="Typing SVG" /></a>
 
