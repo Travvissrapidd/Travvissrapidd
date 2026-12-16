@@ -1,6 +1,3 @@
-im working on it wait
-
-
 <img width="1536" height="832" alt="Untitled32_20261216180141" src="https://github.com/user-attachments/assets/90418254-e2b9-4829-8d49-4ce2e8a1896a" />
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
