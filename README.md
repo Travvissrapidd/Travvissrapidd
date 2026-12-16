@@ -20,7 +20,12 @@
   <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> aa </p> </td>
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=oooooooohhh....;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+obsessed+%2C%2C+uh;I'm+Obsessed+..+uh;.;I+think+im+a+little+bit+obsessed+%2C+uh..;I+said+felicia+%2C+brandy+%2C+marley+and+jess+%2C+yeah;I+said+i+think+I'm+A+little+bit+obsessed+%2C+hey;I+said+selena+and+rina+%2C+gina+and+carly+and+haley;You+know+you're+my+baby+!+.+.+" alt="Typing SVG" /></a>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=94283E&width=435&lines=.;Staaacyyy+%E2%94%80%E2%94%80%E2%94%80;.;Macyyyy+%E2%94%80%E2%94%80%E2%94%80;.;Tracy+%E2%94%80%E2%94%80%E2%94%80+%28+traaacyyy..+%29;.;I+said+%E2%94%80;Re-re-rebeeecaaaaa+.+.+.;.;Stacy+%2C+carly+%2C+haley+%2C+felicia+%2C+;marley+%2C+jess+%2C+rina+%2C+carly+;brandy+%2C+gina+%2C++felicia+%2C+stacy;harley+%2C+melissa+%2C+jill+.+marley+.+.+." alt="Typing SVG" /></a>
+</p> </td>
 
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p>   <img width="400" height="363" alt="Untitled28_20261216183921" src="https://github.com/user-attachments/assets/4a694c28-f661-4e32-b0cb-3ce8c143fe4c" /></p> </td> </tr> </table></div>
