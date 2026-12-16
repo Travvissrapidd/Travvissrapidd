@@ -7,10 +7,17 @@
 
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
+
+꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
+
+
+  ![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d)
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=Lead+me+on+I+wont+ignore+it+.+I'll+go;.;I+think+I'm+a+little+bit+obsessed+.;Cuz+everytime+you+call+%2C+%E2%94%80%E2%94%80%E2%94%80%E2%94%80;And+i+get+just+a+little+bit+%E2%94%80%E2%94%80;.;And+I+like+it+.;." alt="Typing SVG" /></a>
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=94283E&width=435&lines=.;Craaaazzzzyyy.....;.;I+fall+again+.;.;Depresseeed;.;I+think+i+like+it+." alt="Typing SVG" /></a>
+
+  ꒰ྀི১ ─────────────────────── ໒꒱ིྀ
   
    </p> </td> </tr> </table></div>
 
