@@ -6,6 +6,8 @@
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <img width="1027" height="1563" alt="Untitled32_20261216181142" src="https://github.com/user-attachments/assets/306733ac-af38-4336-adff-116fd4746aef" /> </p> </td>
 
 
-<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> here idiot <img width="400" height="363" alt="Untitled28_20261216183921" src="https://github.com/user-attachments/assets/4a694c28-f661-4e32-b0cb-3ce8c143fe4c" /> </p> </td> </tr> </table></div>
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> here idiot
+  
+  <img width="400" height="363" alt="Untitled28_20261216183921" src="https://github.com/user-attachments/assets/4a694c28-f661-4e32-b0cb-3ce8c143fe4c" /> </p> </td> </tr> </table></div>
 
 <img width="1195" height="219" alt="Untitled31_20261216173715" src="https://github.com/user-attachments/assets/c2f4ebc3-8c18-42e8-baa8-c222d797d2ff" />
