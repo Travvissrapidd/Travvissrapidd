@@ -55,6 +55,20 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
 
+![](https://adriansblinkiecollection.neocities.org/stamps/b53.gif)
+![](https://adriansblinkiecollection.neocities.org/stamps/b48.jpg )
+![](https://adriansblinkiecollection.neocities.org/stamps/k7.png)
+![](https://adriansblinkiecollection.neocities.org/stamps/f59.gif )
+![](https://adriansblinkiecollection.neocities.org/stamps/e40.gif)
+![](https://adriansblinkiecollection.neocities.org/stamps/j11.gif )
+![](https://adriansblinkiecollection.neocities.org/stamps/j10.gif)
+![](https://adriansblinkiecollection.neocities.org/stamps/i21.png)
+![](https://adriansblinkiecollection.neocities.org/stamps/i22.gif)
+![](https://adriansblinkiecollection.neocities.org/stamps/d86.png)
+![](https://adriansblinkiecollection.neocities.org/stamps/d27.gif)
+![](https://adriansblinkiecollection.neocities.org/stamps/j7.png)
+![](https://adriansblinkiecollection.neocities.org/stamps/b21.gif )
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=oooooooohhh....;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+obsessed+%2C%2C+uh;I'm+Obsessed+..+uh;.;I+think+im+a+little+bit+obsessed+%2C+uh..;I+said+felicia+%2C+brandy+%2C+marley+and+jess+%2C+yeah;I+said+i+think+I'm+A+little+bit+obsessed+%2C+hey;I+said+selena+and+rina+%2C+gina+and+carly+and+haley;You+know+you're+my+baby+!+.+.+" alt="Typing SVG" /></a>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=94283E&width=435&lines=.;Staaacyyy+%E2%94%80%E2%94%80%E2%94%80;.;Macyyyy+%E2%94%80%E2%94%80%E2%94%80;.;Tracy+%E2%94%80%E2%94%80%E2%94%80+%28+traaacyyy..+%29;.;I+said+%E2%94%80;Re-re-rebeeecaaaaa+.+.+.;.;Stacy+%2C+carly+%2C+haley+%2C+felicia+%2C+;marley+%2C+jess+%2C+rina+%2C+carly+;brandy+%2C+gina+%2C++felicia+%2C+stacy;harley+%2C+melissa+%2C+jill+.+marley+.+.+." alt="Typing SVG" /></a>
