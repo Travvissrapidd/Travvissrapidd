@@ -68,7 +68,7 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 ![](https://adriansblinkiecollection.neocities.org/stamps/j7.png)
 ![](https://adriansblinkiecollection.neocities.org/stamps/b21.gif )
 ![](https://adriansblinkiecollection.neocities.org/stamps/b52.gif )
-![](https://adriansblinkiecollection.neocities.org/stamps/b48.jpg)
+![](https://adriansblinkiecollection.neocities.org/stamps/b76.gif)
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=oooooooohhh....;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+obsessed+%2C%2C+uh;I'm+Obsessed+..+uh;.;I+think+im+a+little+bit+obsessed+%2C+uh..;I+said+felicia+%2C+brandy+%2C+marley+and+jess+%2C+yeah;I+said+i+think+I'm+A+little+bit+obsessed+%2C+hey;I+said+selena+and+rina+%2C+gina+and+carly+and+haley;You+know+you're+my+baby+!+.+.+" alt="Typing SVG" /></a>
 
