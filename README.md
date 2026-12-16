@@ -17,6 +17,8 @@ $${\color{#D4744C}\textbf{. . . . . . .꒰ྀི⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ �
 $${\color{#94283E}\textbf{꒰ྀི⏔⏔⏔ ꒰ ᧔ }}$$![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d)$${\color{#94283E}\textbf{ ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ}}$$
 </p>
 
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
+
 $${\color{#D4744C}\textbf{  ꒰ྀི১ ──────────────────────────── ໒꒱ིྀ}}$$
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=Lead+me+on+I+wont+ignore+it+.+I'll+go;.;I+think+I'm+a+little+bit+obsessed+.;Cuz+everytime+you+call+%2C+%E2%94%80%E2%94%80%E2%94%80%E2%94%80;And+i+get+just+a+little+bit+%E2%94%80%E2%94%80;.;And+I+like+it+.;." alt="Typing SVG" /></a>
