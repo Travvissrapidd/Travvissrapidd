@@ -1,3 +1,6 @@
+im working on it wait
+
+
 <img width="1536" height="832" alt="Untitled32_20261216180141" src="https://github.com/user-attachments/assets/90418254-e2b9-4829-8d49-4ce2e8a1896a" />
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
@@ -8,7 +11,7 @@
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
 
-꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
+. . . . . . ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
 
 ꒰ྀི⏔⏔⏔ ꒰ ᧔ ![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d) ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
   
