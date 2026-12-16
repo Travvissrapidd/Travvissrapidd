@@ -78,7 +78,7 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p>  
   
-$${\color{#D4744C}\textbf{. . . . . . .꒰ྀི⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔꒱ིྀ}}$$
+![](https://artwork.neocities.org/dividers/2764849.gif)
   
   <img width="400" height="363" alt="Untitled28_20261216183921" src="https://github.com/user-attachments/assets/4a694c28-f661-4e32-b0cb-3ce8c143fe4c" />
 
