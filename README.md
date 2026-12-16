@@ -10,8 +10,10 @@ im working on it wait
 
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
-
+  
+<p align="center">
 $${\color{#D4744C}\textbf{. . . . . . ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ}}$$
+</p>
 
 $${\color{#94283E}\textbf{꒰ྀི⏔⏔⏔ ꒰ ᧔ }}$$![ANYTHING HERE](https://komarev.com/ghpvc/?username=Travvissrapidd&label=Sniped+People&color=78072d)$${\color{#94283E}\textbf{ ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ}}$$
   
