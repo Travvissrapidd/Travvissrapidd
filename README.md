@@ -1,11 +1,11 @@
 <img width="1536" height="832" alt="Untitled32_20261216180141" src="https://github.com/user-attachments/assets/90418254-e2b9-4829-8d49-4ce2e8a1896a" />
 
-<img width="1027" height="1563" alt="Untitled32_20261216181142" src="https://github.com/user-attachments/assets/306733ac-af38-4336-adff-116fd4746aef" />
+<div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
-<img width="926" height="170" alt="Untitled32_20261216182027" src="https://github.com/user-attachments/assets/20d55889-20ca-4011-a7c7-5d19c8a060f5" />
 
-<img width="520" height="798" alt="Untitled32_20261216182157" src="https://github.com/user-attachments/assets/8022197b-a4c1-447f-a219-6e823f246044" />
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <img width="1027" height="1563" alt="Untitled32_20261216181142" src="https://github.com/user-attachments/assets/306733ac-af38-4336-adff-116fd4746aef" /> </p> </td>
+
+
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> here idiot <img width="520" height="798" alt="Untitled32_20261216182157" src="https://github.com/user-attachments/assets/8022197b-a4c1-447f-a219-6e823f246044" /> </p> </td> </tr> </table></div>
 
 <img width="1195" height="219" alt="Untitled31_20261216173715" src="https://github.com/user-attachments/assets/c2f4ebc3-8c18-42e8-baa8-c222d797d2ff" />
-
-<img width="596" height="541" alt="Untitled32_20261216181810" src="https://github.com/user-attachments/assets/6337cd1e-d988-4d1e-a534-8574292b0d9c" />
