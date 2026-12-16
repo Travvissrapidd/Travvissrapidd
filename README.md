@@ -26,6 +26,24 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=94283E&width=435&lines=.;Craaaazzzzyyy.....;.;I+fall+again+.;.;Depresseeed;.;I+think+i+like+it+." alt="Typing SVG" /></a>
 
 $${\color{#D4744C}\textbf{  ꒰ྀི১ ──────────────────────────── ໒꒱ིྀ}}$$
+
+![](https://adriansblinkiecollection.neocities.org/a81.gif)
+![](https://adriansblinkiecollection.neocities.org/b2.gif)
+![](https://adriansblinkiecollection.neocities.org/a11.gif)
+![](https://adriansblinkiecollection.neocities.org/a40.gif)
+![](https://adriansblinkiecollection.neocities.org/g27.gif)
+![](https://adriansblinkiecollection.neocities.org/g17.gif)
+![](https://adriansblinkiecollection.neocities.org/g7.gif)
+![](https://adriansblinkiecollection.neocities.org/k11.gif)
+![](https://adriansblinkiecollection.neocities.org/)
+![](https://adriansblinkiecollection.neocities.org/s4.gif)
+![](https://adriansblinkiecollection.neocities.org/x3.gif)
+![](https://adriansblinkiecollection.neocities.org/54.gif)
+![](https://adriansblinkiecollection.neocities.org/z18.gif)
+![](https://adriansblinkiecollection.neocities.org/z15.gif)
+![](https://camo.githubusercontent.com/db33eac98c71bdfd8f07ce9ceaf8831023e77778a6fa304c2d4d17d1ad1867b1/68747470733a2f2f66696c65732e636174626f782e6d6f652f727162766f672e676966)
+![](https://camo.githubusercontent.com/509433d98ebd768d6c8fd08e0f4255112f679e4b0982e3d80c120167c298fcff/68747470733a2f2f66696c65732e636174626f782e6d6f652f6f31353637642e676966)
+![](<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/f2b719d5-8d62-4f10-9abd-65a4ab928728" />)
   
    </p> </td> </tr> </table></div>
 
