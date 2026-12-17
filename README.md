@@ -24,9 +24,9 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=94283E&width=435&lines=.;Craaaazzzzyyy.....;.;I+fall+again+.;.;Depresseeed;.;I+think+i+like+it+." alt="Typing SVG" /></a>
 
- [Sniper awww.](https://github.com/pt-fandom)
+ $${\color{#D4744C}\textbf{Me sniper aww.}}$$[pt-fandom](https://github.com/pt-fandom)
  
- [$${\color{#D4744C}\textbf{Me scout awww.}}$$]( https://github.com/pony-town-nominations)
+ $${\color{#D4744C}\textbf{Me scout awww.}}$$[pt-nominations]( https://github.com/pony-town-nominations)
 
 $${\color{#D4744C}\textbf{  ꒰ྀི১ ──────────────────────────── ໒꒱ིྀ}}$$
 
