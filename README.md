@@ -26,7 +26,7 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 
  [Sniper awww.](https://github.com/pt-fandom)
  
- [Me scout awww.]( https://github.com/pony-town-nominations)
+ [$${\color{#D4744C}\textbf{Me scout awww.}}$$]( https://github.com/pony-town-nominations)
 
 $${\color{#D4744C}\textbf{  ꒰ྀི১ ──────────────────────────── ໒꒱ིྀ}}$$
 
