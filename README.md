@@ -39,7 +39,6 @@ $${\color{#491406}\textbf{WERE RED AND WE MUST STASH THE BLINKIES . ! ! !}}$$
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/759b8e25-d07b-4ad5-a541-ce825fa2ce40" />
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/952eb66a-46b5-4715-863e-0d6809109928" />
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/26c2d042-236f-4ffb-8afd-cadba8a3551a" />
-![](<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/26c2d042-236f-4ffb-8afd-cadba8a3551a" />)
 
 
 
