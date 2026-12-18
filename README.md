@@ -90,8 +90,6 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 ![](https://camo.githubusercontent.com/db33eac98c71bdfd8f07ce9ceaf8831023e77778a6fa304c2d4d17d1ad1867b1/68747470733a2f2f66696c65732e636174626f782e6d6f652f727162766f672e676966)
 ![](https://camo.githubusercontent.com/509433d98ebd768d6c8fd08e0f4255112f679e4b0982e3d80c120167c298fcff/68747470733a2f2f66696c65732e636174626f782e6d6f652f6f31353637642e676966)
 ![](<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/f2b719d5-8d62-4f10-9abd-65a4ab928728" />)
-
-<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/26c2d042-236f-4ffb-8afd-cadba8a3551a" />
   
    </p> </td> </tr> </table></div>
 
@@ -117,7 +115,7 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 ![](https://adriansblinkiecollection.neocities.org/stamps/j7.png)
 ![](https://adriansblinkiecollection.neocities.org/stamps/b21.gif )
 ![](https://adriansblinkiecollection.neocities.org/stamps/b52.gif )
-![](https://adriansblinkiecollection.neocities.org/stamps/b76.gif)
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/26c2d042-236f-4ffb-8afd-cadba8a3551a" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=D4744C&width=435&lines=oooooooohhh....;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+of+%28+obsessed+%29;.;.+.+.+I+think+I'm+a+little+bit+obsessed+%2C%2C+uh;I'm+Obsessed+..+uh;.;I+think+im+a+little+bit+obsessed+%2C+uh..;I+said+felicia+%2C+brandy+%2C+marley+and+jess+%2C+yeah;I+said+i+think+I'm+A+little+bit+obsessed+%2C+hey;I+said+selena+and+rina+%2C+gina+and+carly+and+haley;You+know+you're+my+baby+!+.+.+" alt="Typing SVG" /></a>
 
