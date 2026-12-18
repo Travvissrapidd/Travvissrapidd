@@ -82,8 +82,8 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 ![](https://adriansblinkiecollection.neocities.org/g7.gif)
 ![](https://adriansblinkiecollection.neocities.org/k11.gif)
 ![](https://adriansblinkiecollection.neocities.org/)
+<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/d190eb05-38a5-4a4f-97d9-6afc3e9601e7" />
 ![](https://adriansblinkiecollection.neocities.org/s4.gif)
-<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/90d55835-35dd-491c-8206-b44065f93036" />
 ![](https://private-user-images.githubusercontent.com/170672081/718461226-420261c2-e56f-4dce-b6b9-017b2c2cb371.webp?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0NjM3NDgsIm5iZiI6MTc5NzQ2MzQ0OCwicGF0aCI6Ii8xNzA2NzIwODEvNzE4NDYxMjI2LTQyMDI2MWMyLWU1NmYtNGRjZS1iNmI5LTAxN2IyYzJjYjM3MS53ZWJwP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIxNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMTZUMjMyNDA4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODkyYzBmMjJmNGQ3MTRhMTk0MGMxOTcwZmNhZmJmNzRiMWQxOTRmNDkwZWEyYjQxNTdkN2VhODVlM2Y1MDk5YSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGd2VicCJ9.u11rVn_uwfNoGxZwaTGzx0FuYgadc1pEwLJLLwR-28A)
 ![](https://adriansblinkiecollection.neocities.org/z4.gif)
 ![](https://adriansblinkiecollection.neocities.org/h12.gif)
