@@ -113,7 +113,7 @@ $${\color{#D4744C}\textbf{  ꒰ྀི১ ─────────────
 ![](https://adriansblinkiecollection.neocities.org/stamps/i22.gif)
 ![](https://adriansblinkiecollection.neocities.org/stamps/d86.png)
 ![](https://adriansblinkiecollection.neocities.org/stamps/d27.gif)
-![](https://adriansblinkiecollection.neocities.org/stamps/j7.png)
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/54e3229b-8ff6-46ca-9e13-90022b8b0338" />
 ![](https://adriansblinkiecollection.neocities.org/stamps/b21.gif )
 ![](https://adriansblinkiecollection.neocities.org/stamps/b52.gif )
 ![](https://64.media.tumblr.com/4d8f6b37d55b448943fdbc73823b8db4/307b1458c92e7b70-b1/s100x200/3afdebb64b698117bc8b0d4f6c02c58981def9dc.gifv)
